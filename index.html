@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Zufälliges Bild</title>
+</head>
+<body>
+<script>
+  const images = [
+    "https://drive.google.com/uc?export=view&id=1nptPh3NxrgIfO0KD_FM96J3fH-zfzIXy",
+    "https://drive.google.com/uc?export=view&id=1vv79q5rbkhw_-bywdGYwKZqAQBmy75eC",
+    "https://drive.google.com/uc?export=view&id=1g-zSrdpyx5bRLhnqmsN2w0oERDZBDn1Q",
+    "https://drive.google.com/uc?export=view&id=1BSRK84CFdvrJkirOvzbJCFNJoo3qHO4m",
+    "https://drive.google.com/uc?export=view&id=1Xq1Ldgf4GkKw-bVRqn81b0N1hS6QIu2N",
+    "https://drive.google.com/uc?export=view&id=1-MhLER9NATVxXUzGMQikpoLZOMiXgAwL",
+    "https://drive.google.com/uc?export=view&id=1fJ2-4ZLHAStuIWvQkwpvQgyD81-VxOJR",
+    "https://drive.google.com/uc?export=view&id=1wqEuTofsXW0HIbVVJPdCGSTz2wQXBl20",
+    "https://drive.google.com/uc?export=view&id=1HkXk1TpOWABHFJVeTnXrdaLWde__bhOZ",
+    "https://drive.google.com/uc?export=view&id=18ivbc3KnQgKjhvPyL4YJMn4ZhQD5ccdI",
+    "https://drive.google.com/uc?export=view&id=1BiYGOUmcWnCbM2C2dJKhYmYePTPn6e-w",
+    "https://drive.google.com/uc?export=view&id=1SQ_1tEYwHrTzcpLu1_ZdbkGm_hLZ0DAx",
+    "https://drive.google.com/uc?export=view&id=1Qm4uDFjo38Cr2bRrE6nlGBOICP_lBALI",
+    "https://drive.google.com/uc?export=view&id=1LOQSqsZjRAuIe-BG8_M-hRROAq1yuObd",
+    "https://drive.google.com/uc?export=view&id=1tPY6v88qn0WKewOPUHLm4b85murZJIsb",
+    "https://drive.google.com/uc?export=view&id=15JJuU1sZJXkiBsbSF-vKMqbFRlioFOqF",
+    "https://drive.google.com/uc?export=view&id=1q5EoGz9nSka_2VgFy6a_mRo8bB03GyPg",
+    "https://drive.google.com/uc?export=view&id=1wCfYywKBPQH3s0LnmdI1db4gzroTCh3G",
+    "https://drive.google.com/uc?export=view&id=1NLM9-xa7o9jcXlts1Qq3NtWDo9Fcg40R",
+    "https://drive.google.com/uc?export=view&id=1pKr-wnSUaSWWdbvbOD_My3WUJicQf15V",
+    "https://drive.google.com/uc?export=view&id=1Rgnh6L0CJuM96S5BwcWTT0zBiqLROyXI",
+    "https://drive.google.com/uc?export=view&id=1M59eMNvcUxWG_4dZjNePH6KT2yaHJNiv",
+    "https://drive.google.com/uc?export=view&id=1UN6_oNfzidbOfeqdzCpK_gsJBrRBME4c",
+    "https://drive.google.com/uc?export=view&id=1NWWKfNY-zSV0HXQZ3w5rPdOJMq7qy1Uu",
+    "https://drive.google.com/uc?export=view&id=1WyqhP_ODTu_Fts3BVNAiZlHYU9hZz3_r",
+    "https://drive.google.com/uc?export=view&id=1hcaMv6irR1tgT7_hKvDGWO0yOuO5PGkg",
+    "https://drive.google.com/uc?export=view&id=1RC4udKNuCtUk7a-4vOeGnDtyr6kZUeIF",
+    "https://drive.google.com/uc?export=view&id=1a149UwxxlaLNeDLXongjO-kmFzyVaVxt",
+    "https://drive.google.com/uc?export=view&id=1PlC4XwWu7Rb_K5Cb0E8F4KITZ0Xl14Pi",
+    "https://drive.google.com/uc?export=view&id=11L5wy8efaaPBYn20p_PO45n0aubLAYJV",
+    "https://drive.google.com/uc?export=view&id=1usZ6hiwvzDjbE1rQ73YsgxgGyVHmk_sY",
+    "https://drive.google.com/uc?export=view&id=19CiKl2gghvO7pipXGfsXwFXo4rDmzYMO",
+    "https://drive.google.com/uc?export=view&id=14FjxrqAw9TusyBxvpZRv1UvPJ-7Ewu9Q",
+    "https://drive.google.com/uc?export=view&id=1zsi5o7z-7lGW4GIS8JCjcaLI0u-kW7l1",
+    "https://drive.google.com/uc?export=view&id=1yp4tXH5Nq__lR7vsYdRlHC__5aKDLf-_"
+  ];
+
+  // Zufälliges Bild auswählen und Cache durch Query-Parameter verhindern
+  const rand = images[Math.floor(Math.random() * images.length)];
+  window.location.href = rand + "?v=" + new Date().getTime();
+</script>
+</body>
+</html>
